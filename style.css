@@ -1,0 +1,23 @@
+.filterButtons button{
+    height: 100px;
+    width: 100px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.filterButtons button:hover{
+    background-color: #f0f0f0;
+    cursor: pointer;
+}
+
+.filterButtons {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+/* CSS Classes linking to SVG filters */
+.protanopia { filter: url(#protanopia); }
+.deuteranopia { filter: url(#deuteranopia); }
+.tritanopia { filter: url(#tritanopia); }
+.achromatopsia { filter: url(#achromatopsia); }
+.normal { filter: none; }
